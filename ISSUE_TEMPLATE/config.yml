@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and how-to
+    url: https://wiki.shuffleplasma.com
+    about: The Shuffle Wiki answers most questions step by step.
+  - name: Ideas and changes
+    url: https://github.com/Good-Input-Co/.github/blob/main/CONTRIBUTING.md
+    about: Read how changes are agreed before you write code.
