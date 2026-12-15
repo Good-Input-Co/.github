@@ -1,6 +1,6 @@
 # Good Input
 
-Software for KDE Plasma, made to be used by touch, keys and pointer alike.
+Good Input is an independent software studio rethinking the personal computer experience. We're starting with the essentials: your operating system, your desktop and your web browser. Built on open source, shaped by good taste.
 
 - **[Shuffle for Plasma](https://shuffleplasma.com)** turns Plasma into one finished desktop: Cards, Search, Status, Notes, the Shuffle Keyboard and a dock that work together.
 - **The parts are free and open.** Each works on any Plasma desktop on its own:
@@ -10,6 +10,8 @@ Software for KDE Plasma, made to be used by touch, keys and pointer alike.
   [Gooseberry](https://github.com/Good-Input-Co/gooseberry) (Notes),
   [Split Rock](https://github.com/Good-Input-Co/split-rock) (care for your computer) and the
   [Shuffle Keyboard](https://github.com/Good-Input-Co/shuffle-keyboard).
-- **[Output Browser](https://github.com/Good-Input-Co/output-browser)** is a browser built on Firefox that also works without Shuffle.
+  - Help lives in the [Shuffle Wiki](https://wiki.shuffleplasma.com). More at [goodinput.co](https://goodinput.co).
+  
+- **[Output Browser](https://github.com/Good-Input-Co/output-browser)** is a browser built on Firefox that also works without Shuffle. (Alpha release coming December 2026)
 
-Help lives in the [Shuffle Wiki](https://wiki.shuffleplasma.com). More at [goodinput.co](https://goodinput.co).
+**[inputOS](https://github.com/Good-Input-Co/inputOS)** is a curated Arch Linux distro with KDE Plasma Desktop, Shuffle for Plasma comes preinstalled. (Coming January 2027)
