@@ -10,7 +10,7 @@ Good Input is an independent software studio rethinking the personal computer ex
 
 *Alpha release — December 2026.*
 
-**[inputOS](https://github.com/Good-Input-Co/inputOS)** is a curated operating system built on Arch Linux and KDE Plasma, with Shuffle preinstalled. It takes care of the details while giving you the freedom to make it your own.
+**inputOS** is a curated operating system built on Arch Linux and KDE Plasma, with Shuffle preinstalled. It takes care of the details while giving you the freedom to make it your own.
 
 *Coming January 2027.*
 
