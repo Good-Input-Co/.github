@@ -1,6 +1,6 @@
 # Good Input
 
-Good Input is an independent software studio rethinking the personal computer experience. We're starting with the essentials: your operating system, your desktop and your web browser. Built on open source, shaped by good taste.
+Small studio rethinking the big problems - the personal computer experience. Starting with the essentials: your operating system, your desktop and your web browser. Built on open source, shaped by good taste.
 
 ## Our products
 
